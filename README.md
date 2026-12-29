@@ -44,12 +44,14 @@
 <a href="https://github.com/ceminson/ceminson/issues/new?title=seal%3Avermilion+%7C+Your+one-line+note+here&body=Replace+the+note+after+%60%7C%60+in+the+title+and+click+Create.+GitHub+Actions+will+chain+your+RFC-6962+receipt+and+engrave+your+Vermilion+seal+onto+the+profile+ledger+in+~20+seconds."><picture><source media="(prefers-color-scheme: dark)" srcset="assets/v5-stamp-vermilion-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/v5-stamp-vermilion-light.svg" /><img src="assets/v5-stamp-vermilion-dark.svg" alt="Stamp Vermilion Seal" width="33.333%" /></picture></a><a href="https://github.com/ceminson/ceminson/issues/new?title=seal%3Aink+%7C+Your+one-line+note+here&body=Replace+the+note+after+%60%7C%60+in+the+title+and+click+Create.+GitHub+Actions+will+chain+your+RFC-6962+receipt+and+engrave+your+Ink+seal+onto+the+profile+ledger+in+~20+seconds."><picture><source media="(prefers-color-scheme: dark)" srcset="assets/v5-stamp-ink-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/v5-stamp-ink-light.svg" /><img src="assets/v5-stamp-ink-dark.svg" alt="Stamp Ink Seal" width="33.333%" /></picture></a><a href="https://github.com/ceminson/ceminson/issues/new?title=seal%3Abrass+%7C+Your+one-line+note+here&body=Replace+the+note+after+%60%7C%60+in+the+title+and+click+Create.+GitHub+Actions+will+chain+your+RFC-6962+receipt+and+engrave+your+Brass+seal+onto+the+profile+ledger+in+~20+seconds."><picture><source media="(prefers-color-scheme: dark)" srcset="assets/v5-stamp-brass-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/v5-stamp-brass-light.svg" /><img src="assets/v5-stamp-brass-dark.svg" alt="Stamp Brass Seal" width="33.333%" /></picture></a><br>
 <a id="architecture"></a>
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/v5-conduit-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/v5-conduit-light.svg" /><img src="assets/v5-conduit-dark.svg" alt="Local Verification Conduit — Shield, Bridge, Memory, Audit, Seal" width="100%" /></picture><br>
+<a id="vault"></a>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/v5-vault-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/v5-vault-light.svg" /><img src="assets/v5-vault-dark.svg" alt="Mühürlü Kasa — 5 Hazır 100/100 Enstrüman, Tek Tek Açılıyor" width="100%" /></picture><br>
 <a href="https://emanetarsiv.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/v5-colophon-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/v5-colophon-light.svg" /><img src="assets/v5-colophon-dark.svg" alt="ceminson colophon — Istanbul, ORCID 0009-0003-1820-1951, emanetarsiv.com" width="100%" /></picture></a>
 </div>
 
 <a id="instruments"></a>
 <details open>
-<summary><strong>Açık Kaynak Enstrümanlar &amp; Dizin · 7 Live v0.1.0 Repos · 13 Local-First MIT Instruments</strong></summary>
+<summary><strong>Açık Kaynak Enstrümanlar &amp; Mühürlü Kasa · 7 Live · 5 Sealed at 100/100 (Unsealing One by One) · 6 In Forge</strong></summary>
 
 - **01 · [kvkk-ai-guard](https://github.com/ceminson/kvkk-ai-guard)** (`Live · v0.1.0 · 100/100`) — Zero-dependency KVKK &amp; Turkish PII `PreToolUse` firewall for Antigravity &amp; Claude Code
 - **02 · [divan-i-humayun](https://github.com/ceminson/divan-i-humayun)** (`Live · v0.1.0 · 100/100`) — 5-model adversarial LLM parliament, refutation-aware real-disk claim verifier, blind judge, live SSE chamber &amp; offline Ballot HTML
@@ -57,12 +59,17 @@
 - **04 · [is-it-trash](https://github.com/ceminson/is-it-trash)** (`Live · v0.1.0 · 100/100`) — 8-engine pre-push GitHub repo auditor (secrets, SVG XML, PNG IHDR, CI traps &amp; Python AST fake-zero-dep detector)
 - **05 · [atma-ziya](https://github.com/ceminson/atma-ziya)** (`Live · v0.1.0 · 100/100`) — Offline APA/Harvard citation, fake-DOI/arXiv, future-year &amp; TR/EN AI-slop auditor + research MCP installer
 - **06 · [osmanli-tarih-cevirici](https://github.com/ceminson/osmanli-tarih-cevirici)** (`Live · v0.1.0`) — 3-way Hijri ↔ Rumi ↔ Gregorian archival calendar engine (`gurre` / `selh`) · [Live Web](https://emanetarsiv.com/tarih/)
-- **07 · [emynus](https://github.com/ceminson/emynus)** (`Live · v0.1.0 · 100/100`) — 7-layer Epistemic Kernel: Provenance DAG, Split Conformal `ABSTAIN`, Popperian Falsifier, HMAC Vault, Bayesian VOI, Reality Lock &amp; Merkle Ledger
-- **08 · `deli-dumrul`** (`Next Wave`) — Cross-agent file lock, message bridge &amp; blind cross-audit (`Author != Reviewer`) for Antigravity ↔ Claude Code
-- **09 · `always-has-been`** (`Next Wave`) — `0.3 ms` local SQLite FTS5 memory across Antigravity, Claude Code, OpenCode &amp; Codex
-- **10 · `usta-yamuk-olmus`** (`In Vault`) — Computer-vision HTML→PDF QA gate catching dead whitespace rectangles &amp; clipping
-- **11 · `mavi-kirmizi-ocr-diff`** (`In Vault`) — Optical blue/red overlay workbench exposing missed glyphs &amp; Ottoman OCR drift
-- **12 · `az-yakar-cok-kacar`** (`In Vault`) — Room-based MCP context-diet manager &amp; dead-path skill linter
-- **13 · `literally-me-ai`** (`In Vault`) — Zero-cloud local voice &amp; style DNA distilled from your own archive
+- **07 · [emynus](https://github.com/ceminson/emynus)** (`Live · v0.1.0 · 100/100 · Finale Oct 2027`) — 7-layer Epistemic Kernel: Provenance DAG, Split Conformal `ABSTAIN`, Popperian Falsifier, HMAC Vault, Bayesian VOI, Reality Lock &amp; Merkle Ledger
+- **08 · `tests-were-green-yesterday`** (`Sealed · 100/100 · Unsealing Next`) — Zero-dependency Python AST pre-commit hook catching AI agents skipping, deleting, or weakening tests
+- **09 · `readme-or-it-didnt-happen`** (`Sealed · 100/100 · Waiting in Vault`) — Sandboxed CLI &amp; CI verifier that executes every fenced README command and checks expected outputs
+- **10 · `yazilim-ogrenseydin-dede`** (`Sealed · 100/100 · Waiting in Vault`) — 100% offline 100-year family archive survival auditor: format longevity, magic-byte truth, context-rot &amp; 1-byte bit-rot seal
+- **11 · `nothing-to-see-here`** (`Sealed · 100/100 · Waiting in Vault`) — Interactive RFC-6962 SHA-256 selective redaction exhibition: click any black bar to verify its Merkle proof live in browser WebCrypto
+- **12 · `bilirkisi-matematik-bilmiyor`** (`Sealed · 100/100 · Waiting in Vault`) — Zero-LLM `Decimal`/`Fraction` arithmetic auditor catching multiplication, sum, VAT, leap-year, and interest errors in court expert reports
+- **13 · `deli-dumrul`** (`In Forge`) — Cross-agent file lock, message bridge &amp; blind cross-audit (`Author != Reviewer`) for Antigravity ↔ Claude Code
+- **14 · `always-has-been`** (`In Forge`) — `0.3 ms` local SQLite FTS5 memory across Antigravity, Claude Code, OpenCode &amp; Codex
+- **15 · `usta-yamuk-olmus`** (`In Forge`) — Computer-vision HTML→PDF QA gate catching dead whitespace rectangles &amp; clipping
+- **16 · `mavi-kirmizi-ocr-diff`** (`In Forge`) — Optical blue/red overlay workbench exposing missed glyphs &amp; Ottoman OCR drift
+- **17 · `az-yakar-cok-kacar`** (`In Forge`) — Room-based MCP context-diet manager &amp; dead-path skill linter
+- **18 · `literally-me-ai`** (`In Forge`) — Zero-cloud local voice &amp; style DNA distilled from your own archive
 
 </details>

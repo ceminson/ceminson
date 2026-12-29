@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="368" viewBox="0 0 900 368" role="img" aria-label="Mühürlü Kasa — 5 Hazır 100/100 Enstrüman, Tek Tek Açılıyor">
+  <defs>
+    <linearGradient id="bg-v56-dark" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#111216"/>
+      <stop offset="55%" stop-color="#090A0D"/>
+      <stop offset="100%" stop-color="#0E0F13"/>
+    </linearGradient>
+    <linearGradient id="bvl-v56-dark" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#2D2924"/>
+      <stop offset="100%" stop-color="#171513"/>
+    </linearGradient>
+  </defs>
+  <style>
+    @keyframes noktaPulse { 0%, 100% { opacity: 1; } 50% { opacity: 0.3; } }
+    .nokta-live { animation: noktaPulse 2.4s ease-in-out infinite; }
+    @media (prefers-reduced-motion: reduce) { .nokta-live { animation: none; } }
+  </style>
+
+  <rect x="1" y="1" width="898" height="352" rx="4" fill="url(#bg-v56-dark)" stroke="url(#bvl-v56-dark)" stroke-width="1.0"/>
+
+  <!-- Header -->
+  <text x="36" y="31.5" fill="#DDD4C4" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, monospace" font-size="9.0" font-weight="600" letter-spacing="1.5">MÜHÜRLÜ KASA · THE SEALED VAULT</text>
+  <text x="864" y="31.5" text-anchor="end" fill="#9E9587" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, monospace" font-size="8.6" letter-spacing="1.0">5 HAZIR · 100/100 MÜHÜRLÜ · TEK TEK AÇILIYOR</text>
+  <line x1="36" y1="43" x2="864" y2="43" stroke="#221F1B" stroke-width="1"/>
+
+  <!-- ROW 1: 3 Cards -->
+  <!-- Drop 08 (Focal Card matching v5.6 red highlight) -->
+  <rect x="36" y="55" width="268" height="118" rx="10" fill="#180D0E" stroke="#D92B1C" stroke-width="1.25"/>
+  <polygon points="54,70 57.5,73.5 54,77 50.5,73.5" fill="#D92B1C" class="nokta-live"/>
+  <text x="64" y="76.5" fill="#E84133" font-family="ui-monospace, Menlo, monospace" font-size="8.2" font-weight="700" letter-spacing="1.0">DROP 08 · SIRADAKİ AÇILIŞ</text>
+  <text x="50" y="102" fill="#F5F0E6" font-family="Georgia, 'Times New Roman', serif" font-size="16.2" font-weight="400">tests-were-green-yesterday</text>
+  <text x="50" y="122" fill="#C7BEB0" font-family="-apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="10.4">AI ajanı testi silip/skip ekleyince commit'i</text>
+  <text x="50" y="137" fill="#C7BEB0" font-family="-apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="10.4">reddeden Python AST pre-commit kapısı.</text>
+  <text x="50" y="159" fill="#9E9587" font-family="ui-monospace, Menlo, monospace" font-size="8.0" letter-spacing="0.8">100/100 · 11/11 TEST · 0 DIŞ PAKET</text>
+
+  <!-- Drop 09 -->
+  <rect x="316" y="55" width="268" height="118" rx="10" fill="#0E0F13" stroke="#26231F" stroke-width="1.05"/>
+  <text x="330" y="76.5" fill="#DDD4C4" font-family="ui-monospace, Menlo, monospace" font-size="8.2" font-weight="700" letter-spacing="1.0">DROP 09 · KASADA MÜHÜRLÜ</text>
+  <text x="330" y="102" fill="#F5F0E6" font-family="Georgia, 'Times New Roman', serif" font-size="16.2" font-weight="400">readme-or-it-didnt-happen</text>
+  <text x="330" y="122" fill="#B8AFA2" font-family="-apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="10.4">README'deki her komutu temiz kum</text>
+  <text x="330" y="137" fill="#B8AFA2" font-family="-apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="10.4">havuzunda çalıştırıp çıktıyı doğrular.</text>
+  <text x="330" y="159" fill="#8A8175" font-family="ui-monospace, Menlo, monospace" font-size="8.0" letter-spacing="0.8">100/100 · 3/3 DOGFOOD · 0 DIŞ PAKET</text>
+
+  <!-- Drop 10 -->
+  <rect x="596" y="55" width="268" height="118" rx="10" fill="#0E0F13" stroke="#26231F" stroke-width="1.05"/>
+  <text x="610" y="76.5" fill="#DDD4C4" font-family="ui-monospace, Menlo, monospace" font-size="8.2" font-weight="700" letter-spacing="1.0">DROP 10 · KASADA MÜHÜRLÜ</text>
+  <text x="610" y="102" fill="#F5F0E6" font-family="Georgia, 'Times New Roman', serif" font-size="16.2" font-weight="400">yazilim-ogrenseydin-dede</text>
+  <text x="610" y="122" fill="#B8AFA2" font-family="-apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="10.4">%100 çevrimdışı 100 yıl aile arşivi</text>
+  <text x="610" y="137" fill="#B8AFA2" font-family="-apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="10.4">dayanıklılık, sihirli bayt ve bit-rot testi.</text>
+  <text x="610" y="159" fill="#8A8175" font-family="ui-monospace, Menlo, monospace" font-size="8.0" letter-spacing="0.8">100/100 · 0 BULUT · SHA256SUMS</text>
+
+  <!-- ROW 2: 2 Wider Cards -->
+  <!-- Drop 11 -->
+  <rect x="36" y="185" width="408" height="112" rx="10" fill="#0E0F13" stroke="#26231F" stroke-width="1.05"/>
+  <text x="50" y="206.5" fill="#DDD4C4" font-family="ui-monospace, Menlo, monospace" font-size="8.2" font-weight="700" letter-spacing="1.0">DROP 11 · ETKİLEŞİMLİ WEBCRYPTO SERGİSİ</text>
+  <text x="50" y="232" fill="#F5F0E6" font-family="Georgia, 'Times New Roman', serif" font-size="17.5" font-weight="400">nothing-to-see-here</text>
+  <text x="50" y="252" fill="#B8AFA2" font-family="-apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="10.6">Siyah sansür şeridine tıkla: gizli metin kapalı kalır, tarayıcı içi</text>
+  <text x="50" y="267" fill="#B8AFA2" font-family="-apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="10.6">RFC-6962 SHA-256 Merkle kanıtı anında doğrulanır · tek şerit açma.</text>
+  <text x="50" y="286" fill="#8A8175" font-family="ui-monospace, Menlo, monospace" font-size="8.0" letter-spacing="0.8">100/100 · ZERO-CDN WEBCRYPTO · 0 GİZLİ BAYT SIZINTISI</text>
+
+  <!-- Drop 12 -->
+  <rect x="456" y="185" width="408" height="112" rx="10" fill="#0E0F13" stroke="#26231F" stroke-width="1.05"/>
+  <text x="470" y="206.5" fill="#DDD4C4" font-family="ui-monospace, Menlo, monospace" font-size="8.2" font-weight="700" letter-spacing="1.0">DROP 12 · LLM'SİZ HUKUK ARİTMETİĞİ</text>
+  <text x="470" y="232" fill="#F5F0E6" font-family="Georgia, 'Times New Roman', serif" font-size="17.5" font-weight="400">bilirkisi-matematik-bilmiyor</text>
+  <text x="470" y="252" fill="#B8AFA2" font-family="-apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="10.6">Bilirkişi raporlarındaki çarpım, toplam, KDV, artık yıl gün sayısı ve</text>
+  <text x="470" y="267" fill="#B8AFA2" font-family="-apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="10.6">faiz hatalarını Decimal/Fraction kesin kesriyle yakalar · HMK m. 281.</text>
+  <text x="470" y="286" fill="#8A8175" font-family="ui-monospace, Menlo, monospace" font-size="8.0" letter-spacing="0.8">100/100 · 0 LLM · 0 BULUT · MD / CSV / JSON</text>
+
+  <!-- Bottom Suspense Ribbon -->
+  <rect x="36" y="309" width="828" height="29" rx="4" fill="#141315" stroke="#2A2520" stroke-width="0.95"/>
+  <text x="450" y="327" text-anchor="middle" fill="#DDD4C4" font-family="ui-monospace, Menlo, monospace" font-size="8.8" font-weight="600" letter-spacing="0.9">HER ENSTRÜMAN HAZIR VE 100/100 MÜHÜRLÜ — YAVAŞ YAVAŞ AÇILIYOR · WATCH @CEMINSON</text>
+</svg>
