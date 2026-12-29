@@ -1,0 +1,72 @@
+name: Defter-i Ziyaretciyan — Stamp Visitor Seal
+
+on:
+  issues:
+    types: [opened]
+
+permissions:
+  contents: write
+  issues: write
+
+concurrency:
+  group: profile-assets-main
+  cancel-in-progress: false
+
+jobs:
+  stamp-seal:
+    if: >-
+      startsWith(github.event.issue.title, 'seal:vermilion') ||
+      startsWith(github.event.issue.title, 'seal:ink') ||
+      startsWith(github.event.issue.title, 'seal:brass')
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout profile repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Verify chain & engrave visitor seal
+        env:
+          ISSUE_USER: ${{ github.event.issue.user.login }}
+          ISSUE_TITLE: ${{ github.event.issue.title }}
+          ISSUE_NUMBER: ${{ github.event.issue.number }}
+        run: |
+          python3 scripts/stamp_receipt.py \
+            --user "$ISSUE_USER" \
+            --title "$ISSUE_TITLE" \
+            --issue "$ISSUE_NUMBER" \
+            --comment-out /tmp/receipt_comment.md
+
+      - name: Rebuild v5 dual-theme SVGs with new seal
+        run: python3 scripts/build_profile_v5.py
+
+      - name: Commit & push updated ledger
+        env:
+          ISSUE_USER: ${{ github.event.issue.user.login }}
+          ISSUE_NUMBER: ${{ github.event.issue.number }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/receipts.json assets/v5-*.svg
+          if ! git diff --cached --quiet; then
+            git commit -m "seal(ledger): engrave cryptographic receipt from @${ISSUE_USER} (#${ISSUE_NUMBER}) [skip ci]"
+            git push
+          else
+            echo "Ledger unchanged (rate-limited or skipped)."
+          fi
+
+      - name: Reply with cryptographic receipt & close issue
+        if: always()
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          ISSUE_NUMBER: ${{ github.event.issue.number }}
+        run: |
+          if [ -f /tmp/receipt_comment.md ]; then
+            gh issue comment "$ISSUE_NUMBER" --body-file /tmp/receipt_comment.md
+          fi
+          gh issue close "$ISSUE_NUMBER" --reason completed || true

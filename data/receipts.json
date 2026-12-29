@@ -1,0 +1,20 @@
+{
+  "schema": "ceminson-merkle-ledger-v1",
+  "algorithm": "RFC-6962-SHA256-CHAIN",
+  "merkle_root": "769113aa46ddc65dbfe0aff3d95f4b0d902ca01cd5d647b89d513a5044e5e8aa",
+  "count": 1,
+  "entries": [
+    {
+      "seq": 0,
+      "user": "ceminson",
+      "seal": "vermilion",
+      "note": "Everything fades — unless you keep the receipts.",
+      "gregorian": "2026-12-29",
+      "hijri": "19 Receb 1448",
+      "rumi": "16 Kanunuevvel 1442",
+      "leaf_hash": "581f5166f79ea6b145cab57b8291d7fd1e709ffafeea74d20eaad2e80da81c83",
+      "chain_root": "769113aa46ddc65dbfe0aff3d95f4b0d902ca01cd5d647b89d513a5044e5e8aa",
+      "issue": 0
+    }
+  ]
+}

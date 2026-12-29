@@ -1,3 +1,5 @@
 .DS_Store
 __pycache__/
-scripts/
+scripts/build_profile_assets.py
+scripts/build_profile_v4.py
+data/portrait_paths.json
