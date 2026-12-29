@@ -29,80 +29,80 @@ MONO = "ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, monospace"
 SANS = "-apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif"
 
 # =====================================================================
-# DUAL-THEME TOKENS (Obsidian Glass Dark vs. Ahar Vellum Light)
+# DUAL-THEME TOKENS (Pure Emanet Single-Ink: Gece #090A0D vs. Ahar #EEE4CE)
 # =====================================================================
 THEMES: Dict[str, Dict[str, str]] = {
     "dark": {
-        "bg0": "#0A0E14",
-        "bg1": "#111722",
-        "surface": "#0E141D",
-        "surface2": "#141C29",
-        "bevel_top": "#354258",
-        "bevel_bot": "#171F2C",
-        "border": "#222C3D",
-        "border_soft": "#192231",
-        "contour": "#1C2636",
-        "ink": "#F5F0E6",
-        "ink_sub": "#BCC4D0",
-        "ink_muted": "#828D9E",
-        "ink_faint": "#4D596D",
-        "brass": "#D6B06A",
-        "brass_soft": "rgba(214,176,106,0.16)",
-        "vermilion": "#E84133",
-        "vermilion_soft": "rgba(232,65,51,0.16)",
-        "vermilion_wax": "#B9281D",
-        "ink_wax": "#2A3446",
-        "brass_wax": "#9A7738",
-        "live": "#3DD68C",
-        "live_soft": "rgba(61,214,140,0.14)",
-        "ring_main": "#2E3A4E",
-        "ring_fine": "#1E2738",
-        "pill_bg": "#141C29",
-        "pill_border": "#283448",
-        "glass_top": "rgba(255,255,255,0.07)",
-        "cell0": "#131A26",
-        "cell1": "#333D4E",
-        "cell2": "#7A6238",
-        "cell3": "#B88B44",
-        "cell4": "#E84133",
-        "moon_lit": "#E8DFC8",
-        "moon_dark": "#161E2B",
+        "bg0": "#090A0D",
+        "bg1": "#111216",
+        "surface": "#0E0F13",
+        "surface2": "#161513",
+        "bevel_top": "#2D2924",
+        "bevel_bot": "#171513",
+        "border": "#26231F",
+        "border_soft": "#1C1A17",
+        "contour": "#24211D",
+        "ink": "#F4EFE3",
+        "ink_sub": "#CFC7B8",
+        "ink_muted": "#9E9587",
+        "ink_faint": "#665E54",
+        "brass": "#DDD4C4",
+        "brass_soft": "rgba(244,239,227,0.08)",
+        "vermilion": "#D92B1C",
+        "vermilion_soft": "rgba(217,43,28,0.12)",
+        "vermilion_wax": "#8E251B",
+        "ink_wax": "#211B16",
+        "brass_wax": "#54473D",
+        "live": "#F4EFE3",
+        "live_soft": "rgba(244,239,227,0.12)",
+        "ring_main": "#38332D",
+        "ring_fine": "#23201C",
+        "pill_bg": "#151412",
+        "pill_border": "#2D2924",
+        "glass_top": "rgba(244,239,227,0.06)",
+        "cell0": "#151412",
+        "cell1": "#2E2A25",
+        "cell2": "#5C544B",
+        "cell3": "#A69B8D",
+        "cell4": "#D92B1C",
+        "moon_lit": "#F4EFE3",
+        "moon_dark": "#151412",
     },
     "light": {
-        "bg0": "#FAF7F0",
-        "bg1": "#F2ECE0",
-        "surface": "#FDFBF6",
-        "surface2": "#EFE9DC",
-        "bevel_top": "#CFC5B2",
-        "bevel_bot": "#E3DBCC",
-        "border": "#DDD4C4",
-        "border_soft": "#EAE3D5",
-        "contour": "#E3DAC9",
-        "ink": "#181411",
-        "ink_sub": "#443C35",
-        "ink_muted": "#6D6257",
-        "ink_faint": "#A09588",
-        "brass": "#8A6428",
-        "brass_soft": "rgba(138,100,40,0.13)",
+        "bg0": "#EEE4CE",
+        "bg1": "#F7F0E0",
+        "surface": "#F7F0E0",
+        "surface2": "#E7DBC3",
+        "bevel_top": "#CFC3AC",
+        "bevel_bot": "#DDD2BC",
+        "border": "#CEC1A8",
+        "border_soft": "#DDD2BC",
+        "contour": "#D6C9B0",
+        "ink": "#211B16",
+        "ink_sub": "#3E342C",
+        "ink_muted": "#54473D",
+        "ink_faint": "#85786B",
+        "brass": "#54473D",
+        "brass_soft": "rgba(33,27,22,0.07)",
         "vermilion": "#B0180E",
-        "vermilion_soft": "rgba(176,24,14,0.10)",
-        "vermilion_wax": "#9E160D",
-        "ink_wax": "#2A2420",
-        "brass_wax": "#8A6428",
-        "live": "#15803D",
-        "live_soft": "rgba(21,128,61,0.11)",
-        "ring_main": "#CFC5B4",
-        "ring_fine": "#E4DCCE",
-        "pill_bg": "#F2ECE0",
-        "pill_border": "#DDD4C4",
-        "glass_top": "rgba(255,255,255,0.72)",
-        "cell0": "#EFE9DC",
-        "cell1": "#D6CCBA",
-        "cell2": "#B29362",
-        "cell3": "#8A6428",
+        "vermilion_soft": "rgba(176,24,14,0.09)",
+        "vermilion_wax": "#8E251B",
+        "ink_wax": "#211B16",
+        "brass_wax": "#54473D",
+        "live": "#211B16",
+        "live_soft": "rgba(33,27,22,0.09)",
+        "ring_main": "#BEB098",
+        "ring_fine": "#D7CAB2",
+        "pill_bg": "#E7DBC3",
+        "pill_border": "#CEC1A8",
+        "glass_top": "rgba(247,240,224,0.75)",
+        "cell0": "#E5D9C0",
+        "cell1": "#CBBDA3",
+        "cell2": "#8F8070",
+        "cell3": "#473C33",
         "cell4": "#B0180E",
-        "moon_lit": "#8A6428",
-        "moon_dark": "#EFE9DC",
+        "moon_lit": "#211B16",
+        "moon_dark": "#E7DBC3",
     },
 }
 
@@ -233,20 +233,52 @@ def corner_ticks(w: float, h: float, color: str, pad: int = 12, ln: int = 7) -> 
     )
 
 
-def topo_contours(w: float, h: float, color: str, count: int = 5) -> str:
+def topo_contours(w: float, h: float, color: str, count: int = 5, stars_color: str = "") -> str:
+    """Flowing ink horizon mist, liquid water waves & quiet starlight embers."""
     curves = []
+    # Soft distant mountain-ink wash silhouettes flowing along the lower third
+    mist_y = h - 78
+    curves.append(
+        f'<path d="M0 {mist_y+26:.1f} C120 {mist_y-14:.1f}, 240 {mist_y+10:.1f}, 370 {mist_y-6:.1f} '
+        f'C500 {mist_y-22:.1f}, 640 {mist_y+12:.1f}, 760 {mist_y-10:.1f} C830 {mist_y-18:.1f}, 875 {mist_y+4:.1f}, {w} {mist_y-4:.1f} '
+        f'L{w} {h} L0 {h} Z" fill="{color}" opacity="0.28"/>'
+    )
     for k in range(count):
-        y0 = h - 42 - k * 21
-        a1 = 15 + k * 5.0
-        a2 = 11 + (count - 1 - k) * 4.0
-        op = 0.20 + (count - 1 - k) * 0.045
+        y0 = h - 28 - k * 17
+        a1 = 12 + k * 4.5
+        a2 = 9 + (count - 1 - k) * 3.8
+        op = 0.24 + (count - 1 - k) * 0.055
         d = (
-            f"M 14 {y0:.1f} "
-            f"C 170 {y0-a1:.1f}, 300 {y0+a2*0.65:.1f}, 450 {y0-a1*0.7:.1f} "
-            f"S 700 {y0+a2:.1f}, {w-14} {y0-a1*0.35:.1f}"
+            f"M 0 {y0:.1f} "
+            f"C 160 {y0-a1:.1f}, 310 {y0+a2*0.65:.1f}, 460 {y0-a1*0.65:.1f} "
+            f"S 710 {y0+a2:.1f}, {w} {y0-a1*0.30:.1f}"
         )
-        curves.append(f'<path d="{d}" fill="none" stroke="{color}" stroke-width="0.85" opacity="{op:.2f}"/>')
+        curves.append(f'<path d="{d}" fill="none" stroke="{color}" stroke-width="0.95" opacity="{op:.2f}"/>')
+    if stars_color:
+        # Quiet ink-sky stars (su, tarih, yildiz, insan ve fikir)
+        star_pts = [
+            (604, 82, 1.3, 0.45), (656, 68, 0.9, 0.32), (712, 76, 1.1, 0.40),
+            (796, 72, 1.4, 0.48), (854, 86, 1.0, 0.36), (574, 118, 0.9, 0.28),
+            (870, 134, 1.2, 0.42), (620, 152, 0.8, 0.25), (842, 194, 0.9, 0.30),
+            (462, 92, 0.9, 0.22), (498, 128, 1.1, 0.26), (390, 74, 0.8, 0.18),
+        ]
+        for sx, sy, sr, sop in star_pts:
+            curves.append(f'<circle cx="{sx}" cy="{sy}" r="{sr}" fill="{stars_color}" opacity="{sop}"/>')
     return "".join(curves)
+
+
+def brush_rule(x1: float, x2: float, y: float, color: str, opacity: float = 0.32, h: float = 2.0) -> str:
+    """Organic tapered reed-pen stroke replacing straight ruler hairlines."""
+    mid1 = x1 + (x2 - x1) * 0.28
+    mid2 = x1 + (x2 - x1) * 0.68
+    d = (
+        f"M{x1:.1f} {y:.1f} "
+        f"Q{mid1:.1f} {y - h*0.65:.1f} {mid2:.1f} {y - h*0.35:.1f} "
+        f"Q{x2 - 18:.1f} {y - h*0.1:.1f} {x2:.1f} {y:.1f} "
+        f"Q{mid2:.1f} {y + h*0.55:.1f} {mid1:.1f} {y + h*0.45:.1f} "
+        f"Z"
+    )
+    return f'<path d="{d}" fill="{color}" opacity="{opacity:.2f}"/>'
 
 
 def wax_seal_medallion(cx: float, cy: float, r: float, seal_kind: str, theme: str) -> str:
@@ -392,28 +424,24 @@ def build_hero(
   </style>
 
   <!-- Main Card Chassis -->
-  <rect x="1" y="1" width="{W-2}" height="{CH-2}" rx="14" fill="url(#bg-hero-{theme})" stroke="url(#bvl-hero-{theme})" stroke-width="1.2"/>
+  <rect x="1" y="1" width="{W-2}" height="{CH-2}" rx="4" fill="url(#bg-hero-{theme})" stroke="url(#bvl-hero-{theme})" stroke-width="1.0"/>
   <g clip-path="url(#heroClip-{theme})">
-    {topo_contours(W, CH, t["contour"], count=5)}
+    {topo_contours(W, CH, t["contour"], count=5, stars_color=t["ink"] if theme == "dark" else "")}
     <rect x="1" y="1" width="{W-2}" height="1" fill="{t['glass_top']}"/>
   </g>
-  {corner_ticks(W, CH, t["ink_faint"])}
 
   <!-- Top Live Archival Chronometer Bar -->
-  <line x1="34" y1="52" x2="{W-34}" y2="52" stroke="{t['border_soft']}" stroke-width="1"/>
-  <text x="44" y="35.5" fill="{t['ink_muted']}" font-family="{MONO}" font-size="9.2" letter-spacing="1.1">41°00&#x27;N · 28°58&#x27;E · ISTANBUL</text>
+  {brush_rule(34, W-34, 52, t['ink'], opacity=0.20, h=1.4)}
+  <text x="44" y="35.5" fill="{t['ink_muted']}" font-family="{MONO}" font-size="9.2" letter-spacing="1.0">41°00&#x27;N · 28°58&#x27;E · ISTANBUL</text>
 
-  <circle cx="252" cy="32" r="2.9" fill="{t['live']}" class="beacon"/>
-  <text x="262" y="35.5" fill="{t['ink_sub']}" font-family="{MONO}" font-size="9.0" letter-spacing="0.9">{html.escape(triple_date)}</text>
+  {diamond_drop(252, 32, 5.2, t['vermilion'])}
+  <text x="262" y="35.5" fill="{t['ink_sub']}" font-family="{MONO}" font-size="9.0" letter-spacing="0.8">{html.escape(triple_date)}</text>
 
   {moon_svg}
-  <text x="856" y="35.5" text-anchor="end" fill="{t['brass']}" font-family="{MONO}" font-size="9.4" font-weight="600" letter-spacing="1.3">EMANETARSIV.COM</text>
-
-  <!-- Vertical Hairline -->
-  <line x1="534" y1="68" x2="534" y2="354" stroke="{t['border_soft']}" stroke-width="1"/>
+  <text x="856" y="35.5" text-anchor="end" fill="{t['ink']}" font-family="{MONO}" font-size="9.4" font-weight="600" letter-spacing="1.1">EMANETARSIV.COM</text>
 
   <!-- Left Monograph Chamber (Bilingual TR + EN) -->
-  <text x="45" y="84" fill="{t['brass']}" font-family="{MONO}" font-size="9.1" font-weight="600" letter-spacing="1.4">HUKUK · OSMANLI ARŞİVİ · YEREL AI  ·  LAW &amp; ARCHIVES</text>
+  <text x="45" y="84" fill="{t['ink_muted']}" font-family="{MONO}" font-size="9.1" font-weight="600" letter-spacing="1.2">SU · TARİH · YILDIZ · İNSAN · FİKİR  ·  LAW &amp; ARCHIVES</text>
 
   <g aria-label="Çağrı Eminoğlu.">
     {l1_svg}
@@ -421,10 +449,10 @@ def build_hero(
     {title_drop}
   </g>
 
-  <text x="45" y="246" fill="{t['ink_muted']}" font-family="{MONO}" font-size="10.2" letter-spacing="1.0">@ceminson  ·  ORCID 0009-0003-1820-1951</text>
+  <text x="45" y="246" fill="{t['ink_muted']}" font-family="{MONO}" font-size="10.2" letter-spacing="0.9">@ceminson  ·  ORCID 0009-0003-1820-1951</text>
 
-  <line x1="44" y1="264" x2="504" y2="264" stroke="{t['border']}" stroke-width="1"/>
-  <line x1="44" y1="264" x2="108" y2="264" stroke="{t['vermilion']}" stroke-width="2"/>
+  {brush_rule(44, 504, 264, t['ink'], opacity=0.28, h=1.8)}
+  {brush_rule(44, 114, 264, t['vermilion'], opacity=0.92, h=2.4)}
 
   <text x="44" y="290" fill="{t['ink']}" font-family="{SANS}" font-size="13.5" font-weight="600">Tarihi koda, belgeyi kanıta dönüştürüyorum.</text>
   <text x="44" y="309" fill="{t['ink_muted']}" font-family="{SANS}" font-size="11.7">500 years of Ottoman registers &amp; legal rigor, distilled into zero-dependency code.</text>
@@ -607,14 +635,13 @@ def build_pulse(
     @media (prefers-reduced-motion: reduce) {{ .beat {{ animation: none; }} }}
   </style>
 
-  <rect x="1" y="1" width="{W-2}" height="{CH-2}" rx="14" fill="url(#bg-pulse-{theme})" stroke="url(#bvl-pulse-{theme})" stroke-width="1.15"/>
-  {corner_ticks(W, CH, t["ink_faint"], pad=11, ln=6)}
+  <rect x="1" y="1" width="{W-2}" height="{CH-2}" rx="4" fill="url(#bg-pulse-{theme})" stroke="url(#bvl-pulse-{theme})" stroke-width="1.0"/>
 
   <g>{t1_svg}{t2_svg}{t3_svg}</g>
-  <circle cx="645" cy="45" r="2.8" fill="{t['live']}" class="beat"/>
-  <text x="655" y="48.5" fill="{t['ink_muted']}" font-family="{MONO}" font-size="8.6" letter-spacing="1.0">DAILY GITHUB ACTIONS · UTC 00:05</text>
+  {diamond_drop(645, 45, 5.0, t['vermilion'])}
+  <text x="655" y="48.5" fill="{t['ink_muted']}" font-family="{MONO}" font-size="8.6" letter-spacing="0.9">DAILY GITHUB ACTIONS · UTC 00:05</text>
 
-  <line x1="36" y1="74" x2="{W-36}" y2="74" stroke="{t['border_soft']}" stroke-width="1"/>
+  {brush_rule(36, W-36, 74, t['ink'], opacity=0.22, h=1.4)}
   <line x1="628" y1="86" x2="628" y2="250" stroke="{t['border_soft']}" stroke-width="1"/>
 
   <text x="36" y="94" fill="{t['ink_faint']}" font-family="{MONO}" font-size="8.0" letter-spacing="1.1">52-WEEK INK SEISMOGRAPH · CANLI GRAPHQL AKIŞI</text>
@@ -652,8 +679,7 @@ def _world_shell(pos: int, theme: str, uid: str, inner: str, aria: str, extra_cs
     @media (prefers-reduced-motion: reduce) {{ * {{ animation: none !important; }} }}
   </style>
   <g transform="translate({left} 0)">
-    <rect x="1" y="1" width="{cw-2}" height="{ch-2}" rx="13" fill="url(#bg-{uid}-{theme})" stroke="url(#bvl-{uid}-{theme})" stroke-width="1.15"/>
-    {corner_ticks(cw, ch, t["ink_faint"], pad=9, ln=5)}
+    <rect x="1" y="1" width="{cw-2}" height="{ch-2}" rx="4" fill="url(#bg-{uid}-{theme})" stroke="url(#bvl-{uid}-{theme})" stroke-width="1.0"/>
     {inner}
   </g>
 </svg>'''
@@ -753,17 +779,18 @@ def build_world_archive(theme: str, f_reg: CachedFont, duo: dict, craft: dict) -
 
 def build_world_kernel(theme: str, f_reg: CachedFont) -> str:
     t = THEMES[theme]
-    title_svg, _ = f_reg.render("emynus", 22, 74, 28.0, t["ink"], letter_spacing=-0.3)
+    title_svg, tw = f_reg.render("Divan-i Humayun", 22, 74, 24.5, t["ink"], letter_spacing=-0.3)
+    tdrop = diamond_drop(22 + tw + 5.0, 71.0, 6.0, t["vermilion"])
 
     iso_layers = []
     ix, base_y = 146.0, 163.0
-    for idx in range(7):
-        ly = base_y - idx * 8.1
-        is_top = idx == 6
+    for idx in range(5):
+        ly = base_y - idx * 10.5
+        is_top = idx == 4
         fill = t["vermilion_soft"] if is_top else t["surface2"]
-        stroke = t["vermilion"] if is_top else (t["brass"] if idx == 3 else t["ring_main"])
+        stroke = t["vermilion"] if is_top else t["ring_main"]
         sw = "1.35" if is_top else "0.9"
-        pts = f"{ix:.1f},{ly-9.8:.1f} {ix+33:.1f},{ly:.1f} {ix:.1f},{ly+9.8:.1f} {ix-33:.1f},{ly:.1f}"
+        pts = f"{ix:.1f},{ly-10.2:.1f} {ix+35:.1f},{ly:.1f} {ix:.1f},{ly+10.2:.1f} {ix-35:.1f},{ly:.1f}"
         cls = "lev-top" if is_top else f"lev-{idx % 3}"
         iso_layers.append(f'<polygon points="{pts}" fill="{fill}" stroke="{stroke}" stroke-width="{sw}" class="{cls}"/>')
 
@@ -776,25 +803,25 @@ def build_world_kernel(theme: str, f_reg: CachedFont) -> str:
     .lev-top { animation: floatTop 3.6s ease-in-out infinite; }
     """
     inner = f'''
-    <circle cx="27" cy="27" r="3.0" fill="{t['brass']}"/>
-    <text x="37" y="30.5" fill="{t['brass']}" font-family="{MONO}" font-size="8.4" font-weight="600" letter-spacing="1.0">03 · ÇEKİRDEK · KERNEL</text>
-    <text x="270" y="30.5" text-anchor="end" fill="{t['ink_muted']}" font-family="{MONO}" font-size="11">↓</text>
+    {diamond_drop(27, 27, 5.4, t['vermilion'])}
+    <text x="37" y="30.5" fill="{t['ink_muted']}" font-family="{MONO}" font-size="8.4" font-weight="600" letter-spacing="1.0">03 · DİVAN &amp; FİKİR</text>
+    <text x="270" y="30.5" text-anchor="end" fill="{t['ink_muted']}" font-family="{MONO}" font-size="11">↗</text>
 
-    <g>{title_svg}</g>
+    <g>{title_svg}{tdrop}</g>
 
-    <rect x="22" y="92" width="248" height="86" rx="8" fill="{t['surface']}" stroke="{t['border_soft']}" stroke-width="1"/>
+    <rect x="22" y="92" width="248" height="86" rx="3" fill="{t['surface']}" stroke="{t['border_soft']}" stroke-width="1"/>
     <g>{"".join(iso_layers)}</g>
-    <text x="34" y="109" fill="{t['vermilion']}" font-family="{MONO}" font-size="7.4" font-weight="600">L7 MERKLE</text>
-    <text x="34" y="169" fill="{t['ink_faint']}" font-family="{MONO}" font-size="7.3">L1 DAG</text>
-    <text x="258" y="169" text-anchor="end" fill="{t['ink_faint']}" font-family="{MONO}" font-size="7.3">CONFORMAL α=0.05</text>
+    <text x="34" y="109" fill="{t['vermilion']}" font-family="{MONO}" font-size="7.4" font-weight="600">BLIND JUDGE</text>
+    <text x="34" y="169" fill="{t['ink_faint']}" font-family="{MONO}" font-size="7.3">5 MODELS</text>
+    <text x="258" y="169" text-anchor="end" fill="{t['ink_faint']}" font-family="{MONO}" font-size="7.3">EMYNUS · OCT 2027</text>
 
-    <text x="22" y="200" fill="{t['ink']}" font-family="{SANS}" font-size="10.8" font-weight="600">Kanıt zinciri, kör çürütücü ve Merkle mührü.</text>
-    <text x="22" y="216" fill="{t['ink_muted']}" font-family="{SANS}" font-size="10.5">7-layer epistemic kernel &amp; RFC-6962 ledger.</text>
+    <text x="22" y="200" fill="{t['ink']}" font-family="{SANS}" font-size="10.8" font-weight="600">5 modelli çapraz sorgu, disk kanıtı ve mühür.</text>
+    <text x="22" y="216" fill="{t['ink_muted']}" font-family="{SANS}" font-size="10.5">All streams converge into Emynus (Oct 2027).</text>
 
-    <line x1="22" y1="230" x2="270" y2="230" stroke="{t['border_soft']}" stroke-width="0.9"/>
-    <text x="22" y="245" fill="{t['vermilion']}" font-family="{MONO}" font-size="8.3" font-weight="600" letter-spacing="0.9">7 PROOF LAYERS · RFC-6962 · LOCAL</text>
+    {brush_rule(22, 270, 230, t['ink'], opacity=0.22, h=1.2)}
+    <text x="22" y="245" fill="{t['vermilion']}" font-family="{MONO}" font-size="8.3" font-weight="600" letter-spacing="0.9">LIVE v0.1.0 · 0 DEPS · MIT</text>
     '''
-    return _world_shell(2, theme, "wkern", inner, "emynus — 7 Katmanlı Epistemik Çekirdek", css)
+    return _world_shell(2, theme, "wkern", inner, "Divan-i Humayun — Çok Modelli Çapraz Sorgu ve Ekim 2027 Emynus Finali", css)
 
 
 # =====================================================================
@@ -844,16 +871,15 @@ def build_craft(theme: str, f_reg: CachedFont, f_ita: CachedFont, craft: dict) -
 
     return f'''<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}" role="img" aria-label="Emanet Arşiv Emeği — 1.687 sayfa yazılan eser, 3.239 birincil arşiv pozu, 105 harita ve levha, 380K+ Osmanlıca bilgi bankası">
   <defs>{bevel_defs(theme, "craft")}</defs>
-  <rect x="1" y="1" width="{W-2}" height="{CH-2}" rx="14" fill="url(#bg-craft-{theme})" stroke="url(#bvl-craft-{theme})" stroke-width="1.15"/>
-  {corner_ticks(W, CH, t["ink_faint"], pad=11, ln=6)}
+  <rect x="1" y="1" width="{W-2}" height="{CH-2}" rx="4" fill="url(#bg-craft-{theme})" stroke="url(#bvl-craft-{theme})" stroke-width="1.0"/>
 
   <g>{h1_svg}{h2_svg}</g>
-  <text x="{W-36}" y="44" text-anchor="end" fill="{t['brass']}" font-family="{MONO}" font-size="8.6" font-weight="600" letter-spacing="1.2">EMANETARSIV.COM · 1500s–1923 ↗</text>
+  <text x="{W-36}" y="44" text-anchor="end" fill="{t['ink_muted']}" font-family="{MONO}" font-size="8.6" font-weight="600" letter-spacing="1.1">EMANETARSIV.COM · 1500s–1923 ↗</text>
 
-  <line x1="36" y1="68" x2="{W-36}" y2="68" stroke="{t['border_soft']}" stroke-width="1"/>
+  {brush_rule(36, W-36, 68, t['ink'], opacity=0.22, h=1.4)}
   {"".join(col_svgs)}
 
-  <line x1="36" y1="179" x2="{W-36}" y2="179" stroke="{t['border_soft']}" stroke-width="0.9"/>
+  {brush_rule(36, W-36, 179, t['ink'], opacity=0.18, h=1.2)}
   <text x="36" y="193" fill="{t['ink_faint']}" font-family="{MONO}" font-size="7.8" letter-spacing="0.8">ÖLÇÜLMÜŞ TOPLAM EMEK · KOPYA BASKILAR, TASLAKLAR VE 3. PARTİ MAKALELER HARİÇ · ZERO LIVING PII</text>
   <text x="{W-36}" y="193" text-anchor="end" fill="{t['ink_muted']}" font-family="{MONO}" font-size="7.8" letter-spacing="0.8">MEASURED FROM LOCAL ARCHIVE</text>
 </svg>'''
@@ -933,13 +959,12 @@ def build_ledger(theme: str, f_reg: CachedFont, f_ita: CachedFont, ledger: dict)
     @media (prefers-reduced-motion: reduce) {{ .beat {{ animation: none; }} }}
   </style>
 
-  <rect x="1" y="1" width="{W-2}" height="{CH-2}" rx="14" fill="url(#bg-ledger-{theme})" stroke="url(#bvl-ledger-{theme})" stroke-width="1.15"/>
-  {corner_ticks(W, CH, t["ink_faint"], pad=11, ln=6)}
+  <rect x="1" y="1" width="{W-2}" height="{CH-2}" rx="4" fill="url(#bg-ledger-{theme})" stroke="url(#bvl-ledger-{theme})" stroke-width="1.0"/>
 
   <g>{hdr_svg}{sub_svg}</g>
 
-  <rect x="612" y="26" width="252" height="28" rx="6" fill="{t['surface']}" stroke="{t['border']}" stroke-width="0.9"/>
-  <circle cx="627" cy="40" r="2.8" fill="{t['live']}" class="beat"/>
+  <rect x="612" y="26" width="252" height="28" rx="3" fill="{t['surface']}" stroke="{t['border']}" stroke-width="0.9"/>
+  {diamond_drop(627, 40, 5.2, t['vermilion'])}
   <text x="637" y="43.5" fill="{t['ink_muted']}" font-family="{MONO}" font-size="8.4" letter-spacing="0.7">ROOT</text>
   <text x="668" y="43.5" fill="{t['brass']}" font-family="{MONO}" font-size="8.8" font-weight="700">{root_hex[:12]}</text>
   <line x1="762" y1="32" x2="762" y2="48" stroke="{t['border']}" stroke-width="0.9"/>
@@ -971,7 +996,7 @@ def build_stamp_button(pos: int, seal_kind: str, theme: str, f_reg: CachedFont) 
     meta = {
         "vermilion": ("Sürh Mühür", "Stamp Vermilion Seal · Issue", t["vermilion"], t["vermilion_soft"]),
         "ink": ("Mürekkep Mühür", "Stamp Ink Seal · Issue", t["ink"], t["pill_bg"]),
-        "brass": ("Pirinç Mühür", "Stamp Brass Seal · Issue", t["brass"], t["brass_soft"]),
+        "brass": ("Ahar Mühür", "Stamp Ahar Seal · Issue", t["ink_muted"], t["brass_soft"]),
     }
     title, sub, accent, badge_bg = meta[seal_kind]
     t_svg, _ = f_reg.render(title, 62, 33, 19.5, t["ink"], letter_spacing=-0.15)
@@ -980,8 +1005,8 @@ def build_stamp_button(pos: int, seal_kind: str, theme: str, f_reg: CachedFont) 
     return f'''<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}" role="img" aria-label="{html.escape(title)} — {html.escape(sub)}">
   <defs>{bevel_defs(theme, f"st-{seal_kind}")}</defs>
   <g transform="translate({left} 0)">
-    <rect x="1" y="1" width="{cw-2}" height="{ch-2}" rx="11" fill="url(#bg-st-{seal_kind}-{theme})" stroke="{accent}" stroke-width="1.05" stroke-opacity="0.58"/>
-    <rect x="2" y="2" width="{cw-4}" height="{ch-4}" rx="10" fill="{badge_bg}" opacity="0.35"/>
+    <rect x="1" y="1" width="{cw-2}" height="{ch-2}" rx="4" fill="url(#bg-st-{seal_kind}-{theme})" stroke="{accent}" stroke-width="1.0" stroke-opacity="0.52"/>
+    <rect x="2" y="2" width="{cw-4}" height="{ch-4}" rx="3" fill="{badge_bg}" opacity="0.32"/>
     {med}
     <g>{t_svg}</g>
     <text x="62" y="50" fill="{t['ink_muted']}" font-family="{MONO}" font-size="8.4" letter-spacing="0.4">{html.escape(sub)}</text>
@@ -999,9 +1024,9 @@ def build_conduit(theme: str, f_reg: CachedFont) -> str:
     H = CH + BOT
 
     stages = [
-        ("01 · KALKAN · GUARD", "kvkk-ai-guard", "Sıfır PII sızıntısı · Mod-11 TCKN & IBAN", "ZERO CLOUD LEAKS", False),
-        ("02 · KÖR DENETİM · AUDIT", "is-it-trash · deli-dumrul", "Yazar != Denetçi · 8 motorlu ön-kontrol", "AUTHOR != REVIEWER", False),
-        ("03 · MÜHÜR · SEAL", "emynus kernel", "Kanıt DAG · Split Conformal · RFC-6962", "CRYPTOGRAPHIC RECEIPT", True),
+        ("01 · KALKAN · SU", "kvkk-ai-guard · silicon", "Sıfır PII sızıntısı · Mod-11 & Apple Silicon", "ZERO CLOUD LEAKS", False),
+        ("02 · DİVAN · DENETİM", "divan · is-it-trash", "5 model çapraz sorgu · 8 motor ön-denetim", "AUTHOR != REVIEWER", False),
+        ("03 · FİNAL · EKİM 2027", "Emynus Horizon", "Tüm araçların birleşeceği epistemik çekirdek", "CONVERGING OCT 2027", True),
     ]
 
     nodes, conduits = [], []
@@ -1015,7 +1040,7 @@ def build_conduit(theme: str, f_reg: CachedFont) -> str:
         main_svg, _ = f_reg.render(main, x + 16, y0 + 47, 19.5, t["ink"], letter_spacing=-0.2)
         nodes.append(
             f'<rect x="{x}" y="{y0}" width="{bw}" height="{bh}" rx="10" fill="{fill}" stroke="{stroke}" stroke-width="{"1.45" if is_seal else "1.05"}"/>'
-            f'<text x="{x+16}" y="{y0+21}" fill="{tag_col}" font-family="{MONO}" font-size="8.4" font-weight="700" letter-spacing="1.0">{tag}</text>'
+            f'<text x="{x+16}" y="{y0+21}" fill="{tag_col}" font-family="{MONO}" font-size="8.4" font-weight="700" letter-spacing="1.0">{html.escape(tag)}</text>'
             f'<g>{main_svg}</g>'
             f'<text x="{x+16}" y="{y0+66}" fill="{t["ink_sub"]}" font-family="{SANS}" font-size="10.4">{html.escape(sub)}</text>'
             f'<text x="{x+16}" y="{y0+82}" fill="{t["ink_faint"]}" font-family="{MONO}" font-size="7.6" letter-spacing="0.9">{foot}</text>'
@@ -1043,8 +1068,7 @@ def build_conduit(theme: str, f_reg: CachedFont) -> str:
     @media (prefers-reduced-motion: reduce) {{ .pulse-fwd, .pulse-back {{ animation: none; }} }}
   </style>
 
-  <rect x="1" y="1" width="{W-2}" height="{CH-2}" rx="14" fill="url(#bg-cond-{theme})" stroke="url(#bvl-cond-{theme})" stroke-width="1.15"/>
-  {corner_ticks(W, CH, t["ink_faint"], pad=10, ln=6)}
+  <rect x="1" y="1" width="{W-2}" height="{CH-2}" rx="4" fill="url(#bg-cond-{theme})" stroke="url(#bvl-cond-{theme})" stroke-width="1.0"/>
 
   <text x="36" y="32" fill="{t['brass']}" font-family="{MONO}" font-size="9.0" font-weight="600" letter-spacing="1.5">YEREL DOĞRULAMA HATTI · LOCAL VERIFICATION PIPELINE</text>
   <text x="{W-36}" y="32" text-anchor="end" fill="{t['ink_muted']}" font-family="{MONO}" font-size="8.7" letter-spacing="1.1">GUARD → AUDIT → SEAL</text>
@@ -1076,7 +1100,7 @@ def build_colophon(theme: str, f_reg: CachedFont, cal: dict) -> str:
     .hb {{ animation: beat 3.2s ease-in-out infinite; }}
     @media (prefers-reduced-motion: reduce) {{ .hb {{ animation: none; }} }}
   </style>
-  <line x1="36" y1="10" x2="{W-36}" y2="10" stroke="{t['border']}" stroke-width="1"/>
+  {brush_rule(36, W-36, 10, t['ink'], opacity=0.25, h=1.5)}
   <g class="hb">{diamond_drop(W / 2, 10, 6.8, t['vermilion'])}</g>
 
   <g>{sig_svg}{drop_svg}</g>
