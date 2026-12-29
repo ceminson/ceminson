@@ -118,7 +118,7 @@
   <text x="56" y="392" fill="#828D9E" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, monospace" font-size="9.1" letter-spacing="0.9">DEPS</text>
 
   <line x1="110" y1="380" x2="110" y2="396" stroke="#192231" stroke-width="1"/>
-  <text x="126" y="392" fill="#F5F0E6" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, monospace" font-size="10.0" font-weight="700">15</text>
+  <text x="126" y="392" fill="#F5F0E6" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, monospace" font-size="10.0" font-weight="700">20</text>
   <text x="146.6" y="392" fill="#828D9E" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, monospace" font-size="9.1" letter-spacing="0.9">CANLI KATKI</text>
 
   <line x1="268.0" y1="380" x2="268.0" y2="396" stroke="#192231" stroke-width="1"/>
