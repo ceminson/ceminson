@@ -15,6 +15,8 @@
   &nbsp;&nbsp;·&nbsp;&nbsp;
   <a href="https://github.com/ceminson/kvkk-ai-guard"><strong>kvkk-ai-guard</strong></a>
   &nbsp;&nbsp;·&nbsp;&nbsp;
+  <a href="https://github.com/ceminson/osmanli-tarih-cevirici"><strong>osmanli-tarih-cevirici</strong></a>
+  &nbsp;&nbsp;·&nbsp;&nbsp;
   <a href="#instruments"><strong>Instruments</strong></a>
   &nbsp;&nbsp;·&nbsp;&nbsp;
   <a href="#vault"><strong>Vault</strong></a>
@@ -103,7 +105,7 @@
 - **07 · `always-has-been`** (`Planned`) — `0.3 ms` local SQLite FTS5 memory across Antigravity, Claude Code, OpenCode & Codex
 - **08 · `usta-yamuk-olmus`** (`Planned`) — Computer-vision HTML→PDF QA gate catching dead whitespace rectangles & clipping
 - **09 · `mavi-kirmizi-ocr-diff`** (`In Vault`) — Optical blue/red overlay workbench exposing missed glyphs & OCR drift
-- **10 · `osmanli-tarih-cevirici`** (`In Vault`) — 3-way Hijri ↔ Rumi ↔ Gregorian archival calendar engine (`gurre` / `selh`)
+- **10 · [osmanli-tarih-cevirici](https://github.com/ceminson/osmanli-tarih-cevirici)** (`Live · v0.1.0`) — 3-way Hijri ↔ Rumi ↔ Gregorian archival calendar engine (`gurre` / `selh`) · [Live Web](https://emanetarsiv.com/tarih/)
 - **11 · `az-yakar-cok-kacar`** (`Planned`) — Room-based MCP context-diet manager & dead-path skill linter
 - **12 · `literally-me-ai`** (`Planned`) — Zero-cloud local voice & style DNA engine distilled from your own archive
 - **13 · `emynus`** (`Kernel · 7 Layers`) — Epistemic Kernel: Provenance DAG, Split Conformal, Blind Falsifier, Vault, VOI, Reality Lock & Merkle
