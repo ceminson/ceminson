@@ -23,9 +23,9 @@
 <br />
 
 > **Çağrı Eminoğlu** — Avukat, Osmanlı arşivi ve soy tarihi araştırmacısı ([emanetarsiv.com](https://emanetarsiv.com)), İstanbul.
-> Hukuk pratiği ve yüzyıllık arşiv defterleri aynı disiplini ister: müvekkil verisi buluta çıkmaz, belgesiz satır yazılmaz, kanıtsız iddia teslim edilmez. Günlük çalışmada fiilen kullandığım yerel doğrulama ve gizlilik enstrümanlarını sıfır bağımlılıkla, küçük ve denetlenebilir MIT paketleri olarak burada paylaşıyorum.
+> **Tarihi koda, belgeyi kanıta dönüştürüyorum.** 1500'lere uzanan Osmanlı arşiv defterleri ve aktif hukuk pratiği aynı disiplini ister: müvekkil verisi buluta çıkmaz, belgesiz satır yazılmaz, kanıtsız iddia teslim edilmez. Günlük çalışmada fiilen kullandığım doğrulama, paleografi ve gizlilik enstrümanlarını sıfır bağımlılıkla, küçük ve denetlenebilir MIT paketleri olarak burada paylaşıyorum.
 >
-> *Practicing lawyer and Ottoman archival researcher ([emanetarsiv.com](https://emanetarsiv.com) · [ORCID](https://orcid.org/0009-0003-1820-1951)), based in Istanbul. Everything here grew out of daily practice: keeping client data off the cloud, catching fabricated citations before they ship, and working through centuries-old registers without guessing a single line.*
+> ***Turning history into verifiable code.** Practicing lawyer and Ottoman archival researcher ([emanetarsiv.com](https://emanetarsiv.com) · [ORCID](https://orcid.org/0009-0003-1820-1951)), based in Istanbul. Centuries-old Ottoman archival rigor and legal privacy discipline, distilled into small, local-first, zero-dependency MIT instruments.*
 
 <a id="instruments"></a>
 
