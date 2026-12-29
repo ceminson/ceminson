@@ -1,0 +1,19 @@
+{
+  "measured_at": "2026-12-29",
+  "scope": "Aggregate anonymized output across Emanet archival & genealogy works (zero living PII, zero duplicate print variants, zero third-party articles).",
+  "authored_pages_total": 1687,
+  "authored_books_count": 6,
+  "authored_books_pages": 1010,
+  "authored_reports_count": 44,
+  "authored_reports_pages": 677,
+  "primary_archive_folios": 3239,
+  "family_dossiers": 11,
+  "topographic_maps": 23,
+  "annotated_plates": 82,
+  "maps_and_plates_total": 105,
+  "ottoman_lexicon_entries": 380637,
+  "historical_places_gazetteer": 155699,
+  "kadi_court_records": 24398,
+  "proof_graph_edges": 5794,
+  "indexed_historical_persons": 1022
+}

@@ -705,10 +705,12 @@ def build_world_guard(theme: str, f_reg: CachedFont, tel: dict) -> str:
     return _world_shell(0, theme, "wguard", inner, "kvkk-ai-guard — Türkçe PII ve KVKK güvenlik duvarı", css)
 
 
-def build_world_archive(theme: str, f_reg: CachedFont, duo: dict) -> str:
+def build_world_archive(theme: str, f_reg: CachedFont, duo: dict, craft: dict) -> str:
     t = THEMES[theme]
     title_svg, tw = f_reg.render("Emanet", 22, 74, 28.0, t["ink"], letter_spacing=-0.3)
     tdrop = diamond_drop(22 + tw + 5.5, 71.0, 6.8, t["vermilion"])
+    pages_s = f'{int(craft.get("authored_pages_total", 1687)):,}'.replace(",", ".")
+    folios_s = f'{int(craft.get("primary_archive_folios", 3239)):,}'.replace(",", ".")
 
     em_paths = duo.get("emanet_mark", {}).get("paths", [])
     mark_svg = ""
@@ -744,7 +746,7 @@ def build_world_archive(theme: str, f_reg: CachedFont, duo: dict) -> str:
     <text x="22" y="216" fill="{t['ink_muted']}" font-family="{SANS}" font-size="10.5">Archival paleography &amp; verified provenance.</text>
 
     <line x1="22" y1="230" x2="270" y2="230" stroke="{t['border_soft']}" stroke-width="0.9"/>
-    <text x="22" y="245" fill="{t['brass']}" font-family="{MONO}" font-size="8.3" font-weight="600" letter-spacing="0.9">EMANETARSIV.COM · ORCID</text>
+    <text x="22" y="245" fill="{t['brass']}" font-family="{MONO}" font-size="8.2" font-weight="600" letter-spacing="0.8">{pages_s} S. · {folios_s} POZ · EMANETARSIV.COM</text>
     '''
     return _world_shell(1, theme, "warch", inner, "Emanet — Osmanlı arşiv ve soy tarihi araştırmaları", css)
 
@@ -793,6 +795,68 @@ def build_world_kernel(theme: str, f_reg: CachedFont) -> str:
     <text x="22" y="245" fill="{t['vermilion']}" font-family="{MONO}" font-size="8.3" font-weight="600" letter-spacing="0.9">7 PROOF LAYERS · RFC-6962 · LOCAL</text>
     '''
     return _world_shell(2, theme, "wkern", inner, "emynus — 7 Katmanlı Epistemik Çekirdek", css)
+
+
+# =====================================================================
+# PLATE 3B — EMANET VERIFIED ARCHIVAL OUTPUT & CRAFT LEDGER (900 x 216)
+# =====================================================================
+def build_craft(theme: str, f_reg: CachedFont, f_ita: CachedFont, craft: dict) -> str:
+    t = THEMES[theme]
+    W, CH, BOT = 900, 202, 14
+    H = CH + BOT
+
+    h1_svg, h1_w = f_reg.render("Emanet Arşiv Emeği", 36, 48, 25.0, t["ink"], letter_spacing=-0.25)
+    h2_svg, _ = f_ita.render("Verified Archival Output", 36 + h1_w + 13, 48, 19.0, t["brass"], letter_spacing=-0.1)
+
+    pages_tot = f'{int(craft["authored_pages_total"]):,}'.replace(",", ".")
+    books_c = int(craft["authored_books_count"])
+    books_p = f'{int(craft["authored_books_pages"]):,}'.replace(",", ".")
+    rpts_c = int(craft["authored_reports_count"])
+    folios = f'{int(craft["primary_archive_folios"]):,}'.replace(",", ".")
+    dossiers = int(craft["family_dossiers"])
+    mp_tot = str(int(craft["maps_and_plates_total"]))
+    maps_c = int(craft["topographic_maps"])
+    plates_c = int(craft["annotated_plates"])
+    lex_k = f'{int(craft["ottoman_lexicon_entries"]) // 1000}K+'
+    places_k = f'{int(craft["historical_places_gazetteer"]) // 1000}K'
+    edges_s = f'{int(craft["proof_graph_edges"]):,}'.replace(",", ".")
+
+    cols = [
+        (pages_tot, t["vermilion"], "sayfa yazılan eser", f"{books_c} kitap ({books_p} s.) · {rpts_c} rapor", "authored books & reports"),
+        (folios, t["ink"], "birincil arşiv pozu", f"{dossiers} soy dosyası · 1500–1923", "primary Ottoman folios"),
+        (mp_tot, t["ink"], "harita & belge levhası", f"{maps_c} DEM harita · {plates_c} kanıt levhası", "WGS84 maps & plates"),
+        (lex_k, t["brass"], "sözlük & kanıt ağı", f"{places_k} yer · {edges_s} kanıt bağı", "offline Ottoman KB & DAG"),
+    ]
+
+    col_svgs = []
+    col_w = (W - 72) / 4.0  # 207px each
+    for i, (num, num_col, tr_lbl, detail, en_lbl) in enumerate(cols):
+        cx0 = 36.0 + i * col_w
+        if i > 0:
+            col_svgs.append(f'<line x1="{cx0-10:.1f}" y1="78" x2="{cx0-10:.1f}" y2="168" stroke="{t["border_soft"]}" stroke-width="1"/>')
+        nsvg, _ = f_reg.render(num, cx0 + 2, 114, 36.0, num_col, letter_spacing=-0.5)
+        col_svgs.append(
+            f'<g>{nsvg}</g>'
+            f'<text x="{cx0+2:.1f}" y="135" fill="{t["ink"]}" font-family="{SANS}" font-size="11.2" font-weight="600">{html.escape(tr_lbl)}</text>'
+            f'<text x="{cx0+2:.1f}" y="152" fill="{t["ink_sub"]}" font-family="{MONO}" font-size="8.4">{html.escape(detail)}</text>'
+            f'<text x="{cx0+2:.1f}" y="167" fill="{t["ink_muted"]}" font-family="{SANS}" font-size="9.6" font-style="italic">{html.escape(en_lbl)}</text>'
+        )
+
+    return f'''<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}" role="img" aria-label="Emanet Arşiv Emeği — 1.687 sayfa yazılan eser, 3.239 birincil arşiv pozu, 105 harita ve levha, 380K+ Osmanlıca bilgi bankası">
+  <defs>{bevel_defs(theme, "craft")}</defs>
+  <rect x="1" y="1" width="{W-2}" height="{CH-2}" rx="14" fill="url(#bg-craft-{theme})" stroke="url(#bvl-craft-{theme})" stroke-width="1.15"/>
+  {corner_ticks(W, CH, t["ink_faint"], pad=11, ln=6)}
+
+  <g>{h1_svg}{h2_svg}</g>
+  <text x="{W-36}" y="44" text-anchor="end" fill="{t['brass']}" font-family="{MONO}" font-size="8.6" font-weight="600" letter-spacing="1.2">EMANETARSIV.COM · 1500s–1923 ↗</text>
+
+  <line x1="36" y1="68" x2="{W-36}" y2="68" stroke="{t['border_soft']}" stroke-width="1"/>
+  {"".join(col_svgs)}
+
+  <line x1="36" y1="179" x2="{W-36}" y2="179" stroke="{t['border_soft']}" stroke-width="0.9"/>
+  <text x="36" y="193" fill="{t['ink_faint']}" font-family="{MONO}" font-size="7.8" letter-spacing="0.8">ÖLÇÜLMÜŞ TOPLAM EMEK · KOPYA BASKILAR, TASLAKLAR VE 3. PARTİ MAKALELER HARİÇ · ZERO LIVING PII</text>
+  <text x="{W-36}" y="193" text-anchor="end" fill="{t['ink_muted']}" font-family="{MONO}" font-size="7.8" letter-spacing="0.8">MEASURED FROM LOCAL ARCHIVE</text>
+</svg>'''
 
 
 # =====================================================================
@@ -1033,6 +1097,7 @@ def main() -> None:
     duo = json.loads((DATA / "portrait_duotone.json").read_text(encoding="utf-8"))
     tel = json.loads((DATA / "telemetry.json").read_text(encoding="utf-8"))
     ledger = json.loads((DATA / "receipts.json").read_text(encoding="utf-8"))
+    craft = json.loads((DATA / "emanet_metrics.json").read_text(encoding="utf-8"))
 
     dt_iso = tel.get("date_istanbul")
     cal_dt = datetime.date.fromisoformat(dt_iso) if dt_iso else None
@@ -1045,8 +1110,9 @@ def main() -> None:
             f"v5-hero-{theme}.svg": build_hero(theme, f_reg, f_ita, duo, tel, ledger, cal),
             f"v5-pulse-{theme}.svg": build_pulse(theme, f_reg, f_ita, tel, cal),
             f"v5-world-guard-{theme}.svg": build_world_guard(theme, f_reg, tel),
-            f"v5-world-archive-{theme}.svg": build_world_archive(theme, f_reg, duo),
+            f"v5-world-archive-{theme}.svg": build_world_archive(theme, f_reg, duo, craft),
             f"v5-world-kernel-{theme}.svg": build_world_kernel(theme, f_reg),
+            f"v5-craft-{theme}.svg": build_craft(theme, f_reg, f_ita, craft),
             f"v5-ledger-{theme}.svg": build_ledger(theme, f_reg, f_ita, ledger),
             f"v5-stamp-vermilion-{theme}.svg": build_stamp_button(0, "vermilion", theme, f_reg),
             f"v5-stamp-ink-{theme}.svg": build_stamp_button(1, "ink", theme, f_reg),
