@@ -1,25 +1,40 @@
-<!-- v5.5 — Archival Horology, 6-Piece Digital Art Exhibition & Living Ledger for github.com/ceminson
+<!-- v6.0 — Living Mind Mirror: Archival Horology, 3 Live Zero-Server Labs, 6-Piece Digital Art Exhibition & RFC-6962 Ledger
      Every SVG plate is built by scripts/build_profile_v5.py; exhibition plates are dual-theme dark/light PNGs.
-     Spacing is baked directly into the viewBoxes so multi-card rows tile with zero HTML gaps. -->
+     Zero broken links · Zero runtime dependencies · 100/100 pre-push audited. -->
 <div align="center">
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/v5-hero-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/v5-hero-light.svg" /><img src="assets/v5-hero-dark.svg" alt="Çağrı Eminoğlu (@ceminson) — Digital Art, Law, Ottoman Archives and Local-First AI" width="100%" /></picture><br>
 <p align="center">
   <a href="https://emanetarsiv.com"><strong>emanetarsiv.com</strong></a>
   &nbsp;·&nbsp;
+  <a href="#live-labs"><strong>3 Live Labs</strong></a>
+  &nbsp;·&nbsp;
+  <a href="#exhibition"><strong>Exhibition</strong></a>
+  &nbsp;·&nbsp;
+  <a href="#ledger"><strong>RFC-6962 Ledger</strong></a>
+  &nbsp;·&nbsp;
+  <a href="#instruments"><strong>18 Instruments</strong></a>
+  &nbsp;·&nbsp;
   <a href="https://x.com/ceminson"><strong>X</strong></a>
   &nbsp;·&nbsp;
   <a href="https://orcid.org/0009-0003-1820-1951"><strong>ORCID</strong></a>
-  &nbsp;·&nbsp;
-  <a href="#exhibition"><strong>Sergi</strong></a>
-  &nbsp;·&nbsp;
-  <a href="https://github.com/ceminson/divan-i-humayun"><strong>divan-i-humayun</strong></a>
-  &nbsp;·&nbsp;
-  <a href="https://github.com/ceminson/kvkk-ai-guard"><strong>kvkk-ai-guard</strong></a>
-  &nbsp;·&nbsp;
-  <a href="#ledger"><strong>Mühür Defteri</strong></a>
 </p>
+</div>
+
+<a id="live-labs"></a>
+
+> **Prove it in 10 seconds — zero install, zero cloud, zero dependencies.** Everything below runs live in your browser or pure stdlib (`100/100` pre-push audited · `9/9` Ubuntu/macOS/Windows CI):
+
+| Instrument | Live Zero-Server Lab (Browser) | 10-Second Local Proof | Measured Signal |
+|---|---|---|---|
+| **[divan-i-humayun](https://github.com/ceminson/divan-i-humayun)** | **[Interactive Decision Ballot ↗](https://ceminson.github.io/divan-i-humayun/)** | `divan demo --rounds 2 --repo-root .` | 5-model trial · blind judge · SHA-256 ledger |
+| **[kvkk-ai-guard](https://github.com/ceminson/kvkk-ai-guard)** | **[Mod-11 / Mod-97 Firewall Lab ↗](https://ceminson.github.io/kvkk-ai-guard/)** | `python3 install.py demo` | `<1 ms` · `0 B` leak · `0` false positives |
+| **[osmanli-tarih-cevirici](https://github.com/ceminson/osmanli-tarih-cevirici)** | **[3-Way Ottoman Calendar ↗](https://emanetarsiv.com/tarih/)** | `python3 -m osmanli_tarih "1312"` | Hijri ↔ Rumi ↔ Gregorian (`gurre`/`selh`) |
+| **[apple-foundation-mcp](https://github.com/ceminson/apple-foundation-mcp)** | On-Device Apple Silicon Swift | `swift build -c release` | `~185 KB` pure Swift · `0` deps · local LLM |
+| **[is-it-trash](https://github.com/ceminson/is-it-trash)** | Pre-Push AST & Leak Gate | `python3 install.py audit . --strict` | `8` audit engines · `0–100` verdict |
+
+<div align="center">
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/v5-pulse-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/v5-pulse-light.svg" /><img src="assets/v5-pulse-dark.svg" alt="Every commit, in ink — live GitHub contribution seismograph and archival date" width="100%" /></picture><br>
-<a href="https://github.com/ceminson/kvkk-ai-guard"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/v5-world-guard-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/v5-world-guard-light.svg" /><img src="assets/v5-world-guard-dark.svg" alt="01 Law and Guard — kvkk-ai-guard" width="33.333%" /></picture></a><a href="https://emanetarsiv.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/v5-world-archive-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/v5-world-archive-light.svg" /><img src="assets/v5-world-archive-dark.svg" alt="02 Archives — Emanet Ottoman archival research" width="33.333%" /></picture></a><a href="https://github.com/ceminson/emynus"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/v5-world-kernel-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/v5-world-kernel-light.svg" /><img src="assets/v5-world-kernel-dark.svg" alt="03 Kernel — emynus 7-Layer Epistemic Kernel" width="33.333%" /></picture></a><br>
+<a href="https://github.com/ceminson/kvkk-ai-guard"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/v5-world-guard-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/v5-world-guard-light.svg" /><img src="assets/v5-world-guard-dark.svg" alt="01 Law and Guard — kvkk-ai-guard" width="33.333%" /></picture></a><a href="https://emanetarsiv.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/v5-world-archive-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/v5-world-archive-light.svg" /><img src="assets/v5-world-archive-dark.svg" alt="02 Archives — Emanet Ottoman archival research" width="33.333%" /></picture></a><a href="https://github.com/ceminson/divan-i-humayun"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/v5-world-kernel-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/v5-world-kernel-light.svg" /><img src="assets/v5-world-kernel-dark.svg" alt="03 Council and Convergence — divan-i-humayun leading into Emynus Oct 2027" width="33.333%" /></picture></a><br>
 <a href="https://emanetarsiv.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/v5-craft-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/v5-craft-light.svg" /><img src="assets/v5-craft-dark.svg" alt="Emanet Arşiv Emeği — 1.687 authored pages, 3.239 primary Ottoman folios, 105 maps and plates, 380K+ offline Ottoman knowledge base" width="100%" /></picture></a><br>
 <a id="exhibition"></a>
 <br>
@@ -51,15 +66,15 @@
 
 <a id="instruments"></a>
 <details open>
-<summary><strong>Açık Kaynak Enstrümanlar &amp; Mühürlü Kasa · 7 Live · 5 Sealed at 100/100 (Unsealing One by One) · 6 In Forge</strong></summary>
+<summary><strong>Open-Source Instruments &amp; Sealed Vault · 6 Live · 6 Sealed at 100/100 (Unsealing Weekly) · 6 In Forge</strong></summary>
 
-- **01 · [kvkk-ai-guard](https://github.com/ceminson/kvkk-ai-guard)** (`Live · v0.1.0 · 100/100`) — Zero-dependency KVKK &amp; Turkish PII `PreToolUse` firewall for Antigravity &amp; Claude Code
-- **02 · [divan-i-humayun](https://github.com/ceminson/divan-i-humayun)** (`Live · v0.1.0 · 100/100`) — 5-model adversarial LLM parliament, refutation-aware real-disk claim verifier, blind judge, live SSE chamber &amp; offline Ballot HTML
-- **03 · [apple-foundation-mcp](https://github.com/ceminson/apple-foundation-mcp)** (`Live · v0.1.0 · 100/100`) — Pure Swift zero-dependency MCP stdio server exposing on-device Apple Silicon `FoundationModels` LLM &amp; 3-pass kinship-safe PII pseudonymization
+- **01 · [kvkk-ai-guard](https://github.com/ceminson/kvkk-ai-guard)** (`Live · v0.1.0 · 100/100`) — Zero-dependency KVKK &amp; Turkish PII `PreToolUse` firewall for Antigravity &amp; Claude Code · [Live Firewall Lab](https://ceminson.github.io/kvkk-ai-guard/)
+- **02 · [divan-i-humayun](https://github.com/ceminson/divan-i-humayun)** (`Live · v0.1.0 · 100/100`) — 5-model adversarial LLM parliament, refutation-aware real-disk claim verifier, blind judge, live SSE chamber &amp; [Live Decision Ballot](https://ceminson.github.io/divan-i-humayun/)
+- **03 · [apple-foundation-mcp](https://github.com/ceminson/apple-foundation-mcp)** (`Live · v0.1.0 · 100/100`) — Pure Swift zero-dependency MCP stdio server (`~185 KB`) exposing on-device Apple Silicon `FoundationModels` LLM &amp; 3-pass kinship-safe PII pseudonymization
 - **04 · [is-it-trash](https://github.com/ceminson/is-it-trash)** (`Live · v0.1.0 · 100/100`) — 8-engine pre-push GitHub repo auditor (secrets, SVG XML, PNG IHDR, CI traps &amp; Python AST fake-zero-dep detector)
 - **05 · [atma-ziya](https://github.com/ceminson/atma-ziya)** (`Live · v0.1.0 · 100/100`) — Offline APA/Harvard citation, fake-DOI/arXiv, future-year &amp; TR/EN AI-slop auditor + research MCP installer
 - **06 · [osmanli-tarih-cevirici](https://github.com/ceminson/osmanli-tarih-cevirici)** (`Live · v0.1.0`) — 3-way Hijri ↔ Rumi ↔ Gregorian archival calendar engine (`gurre` / `selh`) · [Live Web](https://emanetarsiv.com/tarih/)
-- **07 · [emynus](https://github.com/ceminson/emynus)** (`Live · v0.1.0 · 100/100 · Finale Oct 2027`) — 7-layer Epistemic Kernel: Provenance DAG, Split Conformal `ABSTAIN`, Popperian Falsifier, HMAC Vault, Bayesian VOI, Reality Lock &amp; Merkle Ledger
+- **07 · `emynus`** (`Sealed · 100/100 · Oct 2027 Grand Convergence`) — 7-layer Epistemic Kernel uniting all atomic instruments: Provenance DAG, Split Conformal `ABSTAIN`, Popperian Falsifier, HMAC Vault, Bayesian VOI, Reality Lock &amp; Merkle Ledger
 - **08 · `tests-were-green-yesterday`** (`Sealed · 100/100 · Unsealing Next`) — Zero-dependency Python AST pre-commit hook catching AI agents skipping, deleting, or weakening tests
 - **09 · `readme-or-it-didnt-happen`** (`Sealed · 100/100 · Waiting in Vault`) — Sandboxed CLI &amp; CI verifier that executes every fenced README command and checks expected outputs
 - **10 · `yazilim-ogrenseydin-dede`** (`Sealed · 100/100 · Waiting in Vault`) — 100% offline 100-year family archive survival auditor: format longevity, magic-byte truth, context-rot &amp; 1-byte bit-rot seal
@@ -71,5 +86,11 @@
 - **16 · `mavi-kirmizi-ocr-diff`** (`In Forge`) — Optical blue/red overlay workbench exposing missed glyphs &amp; Ottoman OCR drift
 - **17 · `az-yakar-cok-kacar`** (`In Forge`) — Room-based MCP context-diet manager &amp; dead-path skill linter
 - **18 · `literally-me-ai`** (`In Forge`) — Zero-cloud local voice &amp; style DNA distilled from your own archive
+
+```bash
+# Try the flagship zero-dependency instruments locally (Python 3.9+ stdlib only):
+git clone https://github.com/ceminson/divan-i-humayun && python3 -m divan_i_humayun demo --rounds 2
+git clone https://github.com/ceminson/is-it-trash     && python3 is-it-trash/install.py audit . --strict
+```
 
 </details>
