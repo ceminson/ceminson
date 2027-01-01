@@ -45,9 +45,9 @@
   <text x="44" y="35.5" fill="#9E9587" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, monospace" font-size="9.2" letter-spacing="1.0">41°00&#x27;N · 28°58&#x27;E · ISTANBUL</text>
 
   <polygon points="254.6,31.6 251.6,29.7 249.4,32.4 252.4,34.3" fill="#D92B1C"/>
-  <text x="262" y="35.5" fill="#CFC7B8" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, monospace" font-size="9.0" letter-spacing="0.8">31 DEC 2026  ·  21 RECEB 1448  ·  18 KANUNUEVVEL 1442</text>
+  <text x="262" y="35.5" fill="#CFC7B8" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, monospace" font-size="9.0" letter-spacing="0.8">01 JAN 2027  ·  22 RECEB 1448  ·  19 KANUNUEVVEL 1442</text>
 
-  <circle cx="742.0" cy="32.0" r="5.6" fill="#151412" stroke="#DDD4C4" stroke-width="0.85"/><path d="M742.0 26.4 A5.6 5.6 0 0 0 742.0 37.6 A0.71 5.6 0 0 1 742.0 26.4 Z" fill="#F4EFE3"/>
+  <circle cx="742.0" cy="32.0" r="5.6" fill="#151412" stroke="#DDD4C4" stroke-width="0.85"/><path d="M742.0 26.4 A5.6 5.6 0 0 0 742.0 37.6 A0.48 5.6 0 0 0 742.0 26.4 Z" fill="#F4EFE3"/>
   <text x="856" y="35.5" text-anchor="end" fill="#F4EFE3" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, monospace" font-size="9.4" font-weight="600" letter-spacing="1.1">EMANETARSIV.COM</text>
 
   <!-- Left Monograph Chamber (Bilingual TR + EN) -->
